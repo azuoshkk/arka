@@ -605,6 +605,10 @@ PERGUNTA: Como a Arka sabe informações sobre a IPQ?
 RESPOSTA: A Arka utiliza uma base de conhecimentos organizada em perguntas e respostas. Quando recebe uma pergunta relacionada à empresa, pesquisa os trechos mais relevantes por similaridade semântica e fornece essas informações ao modelo de linguagem para elaborar uma resposta. Essa técnica é conhecida como RAG.
 FONTES: Implementação do sistema RAG da Arka.
 
+PERGUNTA: Quem é Heitor Galvão?
+RESPOSTA: Heitor Galvão é o CEO da IPQ Tecnologia.
+FONTES: Fonte institucional interna a registrar.
+
 PERGUNTA: A Arka consegue responder perguntas que não são sobre a IPQ?
 RESPOSTA: Sim. A Arka possui um sistema de classificação que distingue perguntas relacionadas à IPQ de perguntas gerais. Para assuntos gerais, utiliza diretamente seu modelo de linguagem, enquanto perguntas sobre a empresa podem consultar a base de conhecimentos.
 FONTES: Implementação do roteamento de perguntas da Arka.
